@@ -1,0 +1,22 @@
+app:
+  name: MyLocalApp
+  version: 1.0.0
+server:
+  port: 8181
+postgres:
+  host: localhost
+  port: 5432
+  database: mylocaldb
+  user: localuser
+  password: localpassword
+  sslmode: disable
+redis:
+  nodes: 
+    - 'localhost:6379'
+  db: 0
+jwt:
+  secret: mylocaljwtsecret
+  access-expiration: 3600
+  refresh-expiration: 86400
+log:
+  level: debug
